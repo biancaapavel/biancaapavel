@@ -24,18 +24,26 @@ Currently interested in data engineering, developer workflows, and how tools lik
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-181717?style=flat-square&logo=powerbi&logoColor=F2C811)
 ![Databricks](https://img.shields.io/badge/Databricks-181717?style=flat-square&logo=databricks&logoColor=FF3621)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-181717?style=flat-square)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-181717?style=flat-square&logo=microsoft&logoColor=0078D4)
 ![SQL](https://img.shields.io/badge/SQL-181717?style=flat-square&logo=postgresql&logoColor=white)
+![Big Data](https://img.shields.io/badge/Big%20Data-181717?style=flat-square&logo=apachespark&logoColor=E25A1C)
+
+**AI & Machine Learning**
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-181717?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![AI Algorithms](https://img.shields.io/badge/AI%20Algorithms-181717?style=flat-square&logo=openai&logoColor=412991)
+![Data Mining](https://img.shields.io/badge/Data%20Mining-181717?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 
 **Development & Collaboration**
 
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
 
 **Microsoft Ecosystem**
 
-![Power Platform](https://img.shields.io/badge/Power%20Platform-181717?style=flat-square)
+![Power Platform](https://img.shields.io/badge/Power%20Platform-181717?style=flat-square&logo=powerapps&logoColor=742774)
 ![SharePoint](https://img.shields.io/badge/SharePoint-181717?style=flat-square&logo=microsoftsharepoint&logoColor=038387)
 
 ---
