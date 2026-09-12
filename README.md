@@ -26,7 +26,7 @@ Currently interested in data engineering, developer workflows, and how tools lik
 ![Databricks](https://img.shields.io/badge/Databricks-181717?style=flat-square&logo=databricks&logoColor=FF3621)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-181717?style=flat-square&logo=microsoft&logoColor=0078D4)
 ![SQL](https://img.shields.io/badge/SQL-181717?style=flat-square&logo=postgresql&logoColor=white)
-![Big Data](https://img.shields.io/badge/Big%20Data-181717?style=flat-square&logo=apachespark&logoColor=E25A1C)
+![Big Data](https://img.shields.io/badge/Big%20Data-181717?style=flat-square&logo=buffer&logoColor=white)
 
 **AI & Machine Learning**
 
@@ -40,15 +40,18 @@ Currently interested in data engineering, developer workflows, and how tools lik
 ![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-181717?style=flat-square&logo=azuredevops&logoColor=0078D7)
+![Miro](https://img.shields.io/badge/Miro-181717?style=flat-square&logo=miro&logoColor=FFD02F)
 
 **Microsoft Ecosystem**
 
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-181717?style=flat-square&logo=microsoft365&logoColor=EA3E23)
 ![Power Platform](https://img.shields.io/badge/Power%20Platform-181717?style=flat-square&logo=powerapps&logoColor=742774)
 ![SharePoint](https://img.shields.io/badge/SharePoint-181717?style=flat-square&logo=microsoftsharepoint&logoColor=038387)
 
 ---
 
-## Currently exploring
+## Currently interested in 
 
 `Python` · `Data Engineering` · `Databricks` · `Microsoft Fabric` · `GitHub workflows`
 
