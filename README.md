@@ -1,24 +1,21 @@
 # Hi, I'm Bianca 👋
 
-MSc Software Design student at IT University of Copenhagen, working with Data & Analytics.
+**MSc Software Design Student @ IT University of Copenhagen** | **Data & Analytics @ Novo Nordisk**
 
-I enjoy working at the intersection of **data, software and people** — turning business needs into practical digital solutions.
-
-Currently interested in data engineering, developer workflows, and how tools like GitHub, Databricks and Microsoft Fabric can make analytics work more scalable and collaborative.
+I work at the intersection of **data engineering, software design, and business domain knowledge**—translating complex organizational needs into reliable, scalable data pipelines and analytical solutions.
 
 ---
 
-## About
+## 💡 About Me
 
-- 🎓 MSc in Software Design @ ITU Copenhagen
-- 📊 Data & Analytics @ Novo Nordisk
-- 🧬 Background in Biotechnology
-- 💡 Interested in data engineering, digitalization and user-centered technology
-- 🌱 Currently strengthening my Python and software engineering skills
+- 🎓 **MSc in Software Design** at IT University of Copenhagen
+- 📊 **Data & Analytics** at Novo Nordisk, focusing on scalable analytics workflows
+- 🧬 **Background in Biotechnology**, bringing strong domain intuition and systems thinking to data challenges
+- ⚙️ **Current Focus:** End-to-end data pipelines, modern lakehouse architectures (Databricks, Microsoft Fabric), and collaborative Git workflows
 
 ---
 
-## Tech & Tools
+## 🛠️ Tech & Tools
 
 **Data & Analytics**
 
@@ -51,18 +48,13 @@ Currently interested in data engineering, developer workflows, and how tools lik
 
 ---
 
-## Currently interested in 
+## 🚀 Featured Projects
 
-`Python` · `Data Engineering` · `Databricks` · `Microsoft Fabric` · `GitHub workflows`
-
----
-
-## A little more about me
-
-I started in biotechnology and gradually moved toward digitalization, analytics and software.
-
-That mix is something I really value: understanding both the **technical side of a solution** and the **people who actually need to use it**.
+- 🤖 **[Buy or Wait? – Financial Decision Agent](https://github.com/biancaapavel/hackerrank-orchestrate-september26)**  
+  Autonomous 90-day cash-flow forecasting engine and multi-criteria combinatorial plan optimizer built for the HackerRank Orchestrate 2026 hackathon. Features deterministic contract validation and multilingual document OCR.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/biiancaapavel)
+## 📬 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biiancaapavel)
