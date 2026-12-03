@@ -8,7 +8,7 @@
 <h3 align="center">Data &amp; Analytics at Novo Nordisk · MSc Software Design at ITU</h3>
 
 <p align="center">
-  I came to software through biotechnology. I build data pipelines and reporting workflows around the questions people need their data to answer.
+  Hi, I am Bianca! Currently passionate about: Data Engineering, AI/ML Engineering. 
 </p>
 
 <p align="center">
