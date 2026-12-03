@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="pixel-studio-still.webp">
-    <img src="pixel-studio.webp" alt="Bianca Pavel coding with her white Westie beside a rainy Copenhagen waterfront window" width="864">
+    <img src="pixel-studio.webp" alt="Bianca Pavel coding with her white Westie beside a window overlooking a rainy waterfront" width="864">
   </picture>
 </p>
 
