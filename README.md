@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="pixel-studio-still.webp">
-    <img src="pixel-studio.webp" alt="Bianca Pavel coding with her white Westie beside a window overlooking a rainy waterfront" width="864">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/biancaapavel/biancaapavel/69ebbd9bd0cc86dc36649393a21781e99bf42cc2/pixel-studio-still.webp">
+    <img src="https://raw.githubusercontent.com/biancaapavel/biancaapavel/69ebbd9bd0cc86dc36649393a21781e99bf42cc2/pixel-studio.webp" alt="Bianca Pavel coding with her white Westie beside a window overlooking a rainy waterfront" width="864">
   </picture>
 </p>
 
