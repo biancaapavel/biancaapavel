@@ -1,60 +1,52 @@
-# Hi, I'm Bianca 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="profile-light.webp">
+  <img alt="Bianca Pavel · Data engineering and software design" src="profile-light.webp" width="100%">
+</picture>
 
-**MSc Software Design Student @ IT University of Copenhagen** | **Data & Analytics @ Novo Nordisk**
+I work in **Data & Analytics at Novo Nordisk** and am pursuing an **MSc in Software Design at the IT University of Copenhagen**. I bring a biotechnology background to data engineering, with a focus on reliable pipelines, reproducible reporting, and the domain context behind the data.
 
-I work at the intersection of **data engineering, software design, and business domain knowledge**—translating complex organizational needs into reliable, scalable data pipelines and analytical solutions.
+[Selected work](#selected-work) · [Tools and interests](#tools-and-interests) · [LinkedIn ↗](https://www.linkedin.com/in/biiancaapavel/)
 
----
+## Selected work
 
-## 💡 About Me
+### Buy or Wait? · Financial decision agent
 
-- 🎓 **MSc in Software Design** at IT University of Copenhagen
-- 📊 **Data & Analytics** at Novo Nordisk, focusing on scalable analytics workflows
-- 🧬 **Background in Biotechnology**, bringing strong domain intuition and systems thinking to data challenges
-- ⚙️ **Current Focus:** End-to-end data pipelines, modern lakehouse architectures (Databricks, Microsoft Fabric), and collaborative Git workflows
+I built a Python agent for **HackerRank Orchestrate 2026** that forecasts 90 days of cash flow and compares payment options against a minimum balance. It combines transaction history, message evidence, and reviewed document extractions to explain when a payment becomes feasible.
 
----
+[Source code ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26) · [Benchmark ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/benchmark.md)
 
-## 🛠️ Tech & Tools
+<details>
+<summary><strong>How the agent works</strong></summary>
 
-**Data & Analytics**
+1. **Reconcile the inputs.** Join financial records and payment options, use reviewed OCR facts from receipts and pay stubs, and interpret relevant English and Indonesian messages.
+2. **Forecast cash flow.** Project supported income and recurring expenses across five currencies, with a balance check at each step.
+3. **Compare and validate plans.** Rank feasible options by spending changes, cost, and timing, then independently replay the selected plan.
 
-![Power BI](https://img.shields.io/badge/Power%20BI-181717?style=flat-square&logo=powerbi&logoColor=F2C811)
-![Databricks](https://img.shields.io/badge/Databricks-181717?style=flat-square&logo=databricks&logoColor=FF3621)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-181717?style=flat-square&logo=microsoft&logoColor=0078D4)
-![SQL](https://img.shields.io/badge/SQL-181717?style=flat-square&logo=postgresql&logoColor=white)
-![Big Data](https://img.shields.io/badge/Big%20Data-181717?style=flat-square&logo=buffer&logoColor=white)
+The default inference run uses the Python standard library and cached image facts. [Read the implementation guide ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/code/README.md)
 
-**AI & Machine Learning**
+</details>
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-181717?style=flat-square&logo=scikitlearn&logoColor=F7931E)
-![AI Algorithms](https://img.shields.io/badge/AI%20Algorithms-181717?style=flat-square&logo=openai&logoColor=412991)
-![Data Mining](https://img.shields.io/badge/Data%20Mining-181717?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+<details>
+<summary><strong>What the benchmark showed</strong></summary>
 
-**Development & Collaboration**
+| Exact match on 25 public examples | Result |
+| :--- | ---: |
+| Recommended payment method | 24/25 |
+| Affordability status | 22/25 |
+| Safe-to-pay amount | 2/25 |
 
-![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-181717?style=flat-square&logo=azuredevops&logoColor=0078D7)
-![Miro](https://img.shields.io/badge/Miro-181717?style=flat-square&logo=miro&logoColor=FFD02F)
+The public examples informed development. The remaining gap was mainly in estimating the exact amount safe to pay. [See the error analysis ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/improvement_report.md)
 
-**Microsoft Ecosystem**
+</details>
 
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-181717?style=flat-square&logo=microsoft365&logoColor=EA3E23)
-![Power Platform](https://img.shields.io/badge/Power%20Platform-181717?style=flat-square&logo=powerapps&logoColor=742774)
-![SharePoint](https://img.shields.io/badge/SharePoint-181717?style=flat-square&logo=microsoftsharepoint&logoColor=038387)
+### Maritime emissions and fuel consumption · Reporting automation
 
----
+I’m working on post-processing and automated reporting for maritime emissions and fuel consumption data. The project connects my interests in data preparation, reproducible workflows, and domain-specific reporting. [Projects on LinkedIn ↗](https://www.linkedin.com/in/biiancaapavel/)
 
-## 🚀 Featured Projects
+## Tools and interests
 
-- 🤖 **[Buy or Wait? – Financial Decision Agent](https://github.com/biancaapavel/hackerrank-orchestrate-september26)**  
-  Autonomous 90-day cash-flow forecasting engine and multi-criteria combinatorial plan optimizer built for the HackerRank Orchestrate 2026 hackathon. Features deterministic contract validation and multilingual document OCR.
-
----
-
-## 📬 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biiancaapavel)
+- **Software development** · Python, Java, Git, GitHub, Azure DevOps
+- **Data engineering** · SQL, Databricks, Microsoft Fabric, lakehouse architectures
+- **Analytics and automation** · Power BI, Power Platform, SharePoint, Microsoft 365
+- **Areas I’m exploring** · Machine learning, data mining, and collaborative data workflows
