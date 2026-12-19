@@ -5,36 +5,32 @@
   </picture>
 </p>
 
-<h3 align="center">Data &amp; Analytics at Novo Nordisk · MSc Software Design at ITU</h3>
+# Hi, I’m Bianca Pavel
 
-<p align="center">
-  Hi, I am Bianca! Currently passionate about: Data Engineering, AI/ML Engineering. 
-</p>
+I work in **Data & Analytics at Novo Nordisk** and I’m pursuing an **MSc in Software Design at ITU**. I’m interested in data engineering and machine learning, especially how software can turn messy data into a clear recommendation.
 
-<p align="center">
-  <a href="#projects">Projects</a> ·
-  <a href="#toolkit">Toolkit</a> ·
-  <a href="#github-activity">Activity</a> ·
-  <a href="https://www.linkedin.com/in/biiancaapavel/">LinkedIn ↗</a>
-</p>
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/biiancaapavel/)
 
-## Projects
+## Selected work
 
-| Project | What I’m building |
-| --- | --- |
-| **[Buy or Wait? ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26)** | A HackerRank Orchestrate agent that forecasts 90 days of cash flow and compares payment plans, using Python and evidence from transactions, messages, and documents. [Benchmark ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/benchmark.md) |
-| **[Maritime emissions and fuel consumption ↗](https://www.linkedin.com/in/biiancaapavel/)** | Post-processing and automated reporting for maritime fuel consumption and emissions data. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 &nbsp; / &nbsp; HACKERRANK ORCHESTRATE</sub>
+      <h3><a href="https://github.com/biancaapavel/hackerrank-orchestrate-september26">Buy or Wait? ↗</a></h3>
+      <p>Can a purchase fit into the next 90 days of someone’s budget? I built a Python agent that forecasts cash flow from transactions, messages and documents, then compares payment plans.</p>
+      <a href="https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/benchmark.md">See results on 25 examples ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 &nbsp; / &nbsp; REPORTING AUTOMATION</sub>
+      <h3>Maritime fuel &amp; emissions</h3>
+      <p>I worked on the steps between collecting vessel data and producing a report. My focus was processing fuel consumption and emissions records and automating report generation.</p>
+    </td>
+  </tr>
+</table>
 
-## Toolkit
+## Tools I use
 
-**Data engineering** · Python, SQL, Databricks, Microsoft Fabric  
-**Analytics & automation** · Power BI, Power Platform  
-**Software development** · Java, Git, GitHub, Azure DevOps
-
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/biancaapavel?tab=overview">
-    <img src="https://www.gitskins.com/api/section/heatmap?username=biancaapavel&amp;theme=github-dark&amp;style=aura" alt="GitSkins heatmap of Bianca Pavel’s public GitHub contributions" width="864">
-  </a>
-</p>
+**Languages** &nbsp; `Python` `SQL` `Java`  
+**Data & analytics** &nbsp; `Databricks` `Microsoft Fabric` `Power BI` `Power Platform`  
+**Development** &nbsp; `Git` `GitHub` `Azure DevOps`
