@@ -17,10 +17,13 @@
 
 Can I afford this now, or should I wait? I built a Python agent for HackerRank Orchestrate that forecasts 90 days of cash flow and compares payment plans. [See how it performed on 25 examples ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/benchmark.md)
 
-<h3 align="center">Currently building</h3>
-<p align="center">
-  <strong>Eleonora</strong> &nbsp; ✦ &nbsp; <strong>Magazin Delta</strong> · a family webshop
-</p>
+### Eleonora Project &nbsp; · &nbsp; `In progress`
+
+I’m building a marketplace where designers and tailors can work together to make custom clothing. Customers will be able to request a piece made to their specifications.
+
+### Magazin Delta &nbsp; · &nbsp; `In progress`
+
+I’m building an online shop for my parents so customers can browse their products and place orders online.
 
 <h2 align="center">✦ &nbsp; Toolkit &nbsp; ✦</h2>
 
