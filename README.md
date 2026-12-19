@@ -5,32 +5,27 @@
   </picture>
 </p>
 
-# Hi, I’m Bianca Pavel
+<p align="center">
+  <strong>Data &amp; Analytics at Novo Nordisk · MSc Software Design at ITU</strong><br>
+  I’m Bianca. I’m interested in data engineering and machine learning.<br>
+  <a href="https://www.linkedin.com/in/biiancaapavel/">Connect on LinkedIn ↗</a>
+</p>
 
-I work in **Data & Analytics at Novo Nordisk** and I’m pursuing an **MSc in Software Design at ITU**. I’m interested in data engineering and machine learning, especially how software can turn messy data into a clear recommendation.
+<h2 align="center">✦ &nbsp; Selected projects &nbsp; ✦</h2>
 
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/biiancaapavel/)
+### [Buy or Wait? ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26)
 
-## Selected work
+Can I afford this now, or should I wait? I built a Python agent for HackerRank Orchestrate that forecasts 90 days of cash flow and compares payment plans. [See how it performed on 25 examples ↗](https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/benchmark.md)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 &nbsp; / &nbsp; HACKERRANK ORCHESTRATE</sub>
-      <h3><a href="https://github.com/biancaapavel/hackerrank-orchestrate-september26">Buy or Wait? ↗</a></h3>
-      <p>Can a purchase fit into the next 90 days of someone’s budget? I built a Python agent that forecasts cash flow from transactions, messages and documents, then compares payment plans.</p>
-      <a href="https://github.com/biancaapavel/hackerrank-orchestrate-september26/blob/main/evaluation/benchmark.md">See results on 25 examples ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 &nbsp; / &nbsp; REPORTING AUTOMATION</sub>
-      <h3>Maritime fuel &amp; emissions</h3>
-      <p>I worked on the steps between collecting vessel data and producing a report. My focus was processing fuel consumption and emissions records and automating report generation.</p>
-    </td>
-  </tr>
-</table>
+<h3 align="center">Currently building</h3>
+<p align="center">
+  <strong>Eleonora</strong> &nbsp; ✦ &nbsp; <strong>Magazin Delta</strong> · a family webshop
+</p>
 
-## Tools I use
+<h2 align="center">✦ &nbsp; Toolkit &nbsp; ✦</h2>
 
-**Languages** &nbsp; `Python` `SQL` `Java`  
-**Data & analytics** &nbsp; `Databricks` `Microsoft Fabric` `Power BI` `Power Platform`  
-**Development** &nbsp; `Git` `GitHub` `Azure DevOps`
+<p align="center">
+  <code>Python</code> <code>SQL</code> <code>Java</code><br>
+  <code>Databricks</code> <code>Microsoft Fabric</code> <code>Power BI</code> <code>Power Platform</code><br>
+  <code>Git</code> <code>GitHub</code> <code>Azure DevOps</code>
+</p>
